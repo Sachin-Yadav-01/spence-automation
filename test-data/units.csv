@@ -1,0 +1,4 @@
+unit_name,payroll_system,hsa_admin_system,org_unit_owner,spence_processing_fee_to_employees,spence_processing_fee_to_employers,1st_payroll_of_year,number_of_payroll_schedules,payroll_schedule,employee_payroll_deduction_cutoff_timing,actual_employer_payroll_processing_cutoff_timing,org_prior_year_avg_contribution,org_avg_eff_tax_rate,state_tax_excluded,state_code,processing_fee_type,processing_fee_value,spence_payroll_deduction_cutoff_hours,unit_has_finch_hsa_deduction_created
+Unit Alpha,gusto,healthequity,John Doe,5.5,10,01/15/2024,2,weekly,3,5,50000,0.25,TRUE,CA,percentage,2.5,24,TRUE
+Unit Beta,adp,optum,Jane Smith,6,12,02/01/2024,1,bi-weekly,2,4,60000,0.28,FALSE,TX,flat,100,6,TRUE
+Unit Gamma,paychex,fidelity,Bob Johnson,4.75,9.5,01/20/2024,1,monthly,5,7,45000,0.22,TRUE,NY,percentage,3,12,TRUE
